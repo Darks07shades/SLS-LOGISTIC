@@ -29,6 +29,7 @@
         <li><a href="services.php">Service</a></li>
         <li><a href="carrer.php">Career</a></li>
         <li><a href="client.php">Clients</a></li>
+        <li><a href="gallery.php">Gallery</a></li>
       </ul>
       <ul class="nav-right-hs">
         <li><a href="https://wa.me/917043161809" target="_blank" rel="noopener noreferrer" id="reachUsWhatsApp" aria-label="Contact us on WhatsApp"><span class="fa fa-whatsapp"></span> Reach us</a></li>
